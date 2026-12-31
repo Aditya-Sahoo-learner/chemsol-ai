@@ -33,6 +33,39 @@ code{color:#15803d!important}
 </style>
 """, unsafe_allow_html=True)
 
+st.markdown("""
+<style>
+.stApp, .stApp p, .stApp span, .stApp label, .stApp li,
+[data-testid="stMarkdownContainer"], [data-testid="stWidgetLabel"],
+[data-testid="stMetricLabel"], [data-testid="stMetricValue"],
+[data-testid="stCaptionContainer"], .stTabs [data-baseweb="tab"]{
+color:#111827!important;
+}
+.stTabs [aria-selected="true"], .stTabs [aria-selected="true"] *{
+color:#ffffff!important;
+}
+.stButton>button, .stButton>button *{color:#ffffff!important}
+.stat, .stat b{color:#ffffff!important}
+.stat b{color:#fdba74!important}
+input, textarea, [data-baseweb="select"]>div{
+background:#ffffff!important;color:#111827!important;
+border:2px solid #111827!important;border-radius:12px!important;
+}
+[data-baseweb="popover"], [data-baseweb="menu"], [role="listbox"]{
+background:#ffffff!important;color:#111827!important;
+}
+[role="option"]{background:#ffffff!important;color:#111827!important}
+[role="option"]:hover{background:#ffedd5!important}
+[data-testid="stTable"], [data-testid="stDataFrame"]{
+background:#ffffff!important;color:#111827!important;
+border:2px solid #111827;border-radius:14px;
+}
+[data-testid="stAlert"]{border:2px solid #111827;border-radius:14px}
+[data-testid="stAlert"] *{color:#111827!important}
+header[data-testid="stHeader"]{background:transparent!important}
+</style>
+""", unsafe_allow_html=True)
+
 MODEL_ID = "adityasahooofficial/chemsol-chemberta"
 COMMON = {
     "Aspirin": "CC(=O)Oc1ccccc1C(=O)O",
