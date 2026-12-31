@@ -2,7 +2,8 @@
 
 AI molecule solubility predictor using a fine-tuned ChemBERTa transformer.
 
-**Live Demo:** https://chemsol-ai-official.streamlit.app/
+**Website:** https://aditya-sahoo-learner.github.io/chemsol-ai/
+**Live App:** https://chemsol-ai-official.streamlit.app/
 
 ## Problem
 Poor water solubility is a major reason drug candidates fail. Lab testing every molecule is slow and expensive. ChemSol AI predicts solubility instantly from a SMILES string.
